@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/jpe-cribl/cc-stream-cribl-internal-telemetry/compare/v1.0.1...v1.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* describe an unpublished third-party integration by role ([#60](https://github.com/jpe-cribl/cc-stream-cribl-internal-telemetry/issues/60)) ([f2473bb](https://github.com/jpe-cribl/cc-stream-cribl-internal-telemetry/commit/f2473bbadd204d0fb8f227f0c05d8fcf8298cf59))
+
 ## [1.0.1](https://github.com/jpe-cribl/cc-stream-cribl-internal-telemetry/compare/v1.0.0...v1.0.1) (2026-11-10)
 
 
