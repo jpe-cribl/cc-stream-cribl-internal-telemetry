@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/jpe-cribl/cc-stream-cribl-internal-telemetry/compare/v1.0.2...v1.0.3) (2026-12-20)
+
+
+### Bug Fixes
+
+* **routes:** add terminal default catch-all route ([#64](https://github.com/jpe-cribl/cc-stream-cribl-internal-telemetry/issues/64)) ([396fb1e](https://github.com/jpe-cribl/cc-stream-cribl-internal-telemetry/commit/396fb1ec01322a2ecf44b3a8b914c196e27770c1))
+
 ## [1.0.2](https://github.com/jpe-cribl/cc-stream-cribl-internal-telemetry/compare/v1.0.1...v1.0.2) (2026-12-07)
 
 
